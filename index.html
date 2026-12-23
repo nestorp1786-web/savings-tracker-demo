@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laptop Savings Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Savings Goal Tracker</h1>
+        <p>Target: <strong>$900.00</strong> (Lenovo LOQ)</p>
+      </header>
+
+      <section class="summary">
+        <div class="stat">
+          <span>Saved</span>
+          <strong id="total-saved">$0.00</strong>
+        </div>
+        <div class="stat">
+          <span>Remaining</span>
+          <strong id="remaining">$900.00</strong>
+        </div>
+        <div class="stat">
+          <span>Progress</span>
+          <strong id="progress-text">0%</strong>
+        </div>
+      </section>
+
+      <div class="progress-bar" aria-label="Savings progress">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <section class="card">
+        <h2>Add Entry</h2>
+        <form id="entry-form">
+          <input id="desc" type="text" placeholder="Source (e.g. Translation gig, savings)" required />
+          <input id="amount" type="number" step="0.01" min="0.01" placeholder="Amount ($)" required />
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="list-header">
+          <h2>History</h2>
+          <button id="clear-btn" type="button" class="danger">Reset all</button>
+        </div>
+        <ul id="history-list" class="history"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
